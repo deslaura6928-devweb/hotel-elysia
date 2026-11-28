@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Hôtel Élysia</title>
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>Hôtel Élysia</h1>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="apropos.html">À propos</a></li>
+                <li><a href="chambres.html">Chambres</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="galerie.html">Galerie photos</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="contact-intro">
+            <h2>Contactez-nous</h2>
+            <p>
+                Une question ou une demande particulière ? Notre équipe est à votre écoute.
+            </p>
+        </section>
+
+        <section class="contact-container">
+            <div class="contact-info">
+                <h2>Nos coordonées</h2>
+
+                <div class="contact-item">
+                    <h3>
+                        <i class="fa-solid fa-location-dot"></i> Adresse
+                    </h3>
+                    <p>35 rue de Berri 75008 Paris, France</p>
+                </div>
+
+                <div class="contact-item">
+                    <h3>
+                        <i class="fa-solid fa-phone"></i> Téléphone
+                    </h3>
+                    <p>+33 1 53 53 20 20</p>
+                </div>
+
+                <div class="contact-item">
+                    <h3>
+                        <i class="fa-solid fa-envelope"></i> Adresse mail
+                    </h3>
+                    <p>elysia@inwood-hotels.com</p>
+                </div>
+            </div>
+
+            <div class="contact-form">
+                <h2>Envoyez-nous un message</h2>
+                <form action="#" method="post">
+                    <label for="nom">Nom :</label>
+                    <input type="text" id="nom"
+                           name="nom"
+                           placeholder="Votre nom"
+                           required>
+
+                    <label for="email">Adresse email :</label>
+                    <input type="email" id="email"
+                           name="email"
+                           placeholder="Votre adresse email"
+                           required>
+
+                    <label for="sujet">Sujet :</label>
+                    <input type="text" id="sujet"
+                           name="sujet"
+                           placeholder="Sujet de votre message"
+                           required>
+
+                    <label for="message">Message :</label>
+                    <textarea id="message"
+                              name="message"
+                              rows="5"
+                              placeholder="Écrivez votre message..."
+                              required></textarea>
+
+                    <button type="submit" class="btn">
+                        Envoyer le message
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Hôtel Élysia - Tous droits réservés</p>
+    </footer>
+</body>
+</html>

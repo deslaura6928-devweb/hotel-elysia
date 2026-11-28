@@ -1,0 +1,779 @@
+/* =========================
+   1. VARIABLES DE COULEURS
+========================= */
+
+:root {
+    --bleu-nuit: #071A3D;
+    --bleu-electrique: #164BDB;
+    --dore: #D4AF37;
+    --blanc: #F5F3EF;
+}
+
+/* =========================
+   2. RESET
+========================= */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--blanc);
+    color: var(--bleu-nuit);
+}
+
+/* =========================
+   3. HEADER ET NAVIGATION
+========================= */
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background-color: var(--bleu-nuit);
+}
+
+.logo h1{
+    color: var(--dore);
+    font-size: 28px;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav a{
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav a:hover{
+    color: var(--dore);
+    text-decoration: underline var(--dore);
+}
+
+/* =========================
+   4. HERO
+========================= */
+
+.hero{
+    min-height: 650px;
+    background-image: 
+    linear-gradient(
+            rgba(7, 26, 61, 0.55),
+            rgba(7, 26, 61, 0.55)
+        ),
+        url("../images/bannière.jpg");
+        background-size: cover;
+        background-position: center;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        color: white;
+}
+
+.hero-content h2{
+    font-size: 50px;
+    color: var(--dore);
+    margin-bottom: 20px;
+}
+
+.hero-content p{
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+/* =========================
+   5. BOUTON
+========================= */
+
+.btn{
+    display:inline-block;
+    padding: 15px 30px;
+    background-color: var(--dore);
+    color: var(--bleu-nuit);
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn:hover{
+    background-color: var(--bleu-electrique);
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* =========================
+   6. FOOTER
+========================= */
+
+footer{
+    background-color: var(--bleu-nuit);
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* =========================
+   7. PAGE CHAMBRES
+========================= */
+
+.chambres-intro{
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.chambres-intro h2{
+    color: var(--bleu-nuit);
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.chambres-intro p{
+    font-size: 18px;
+}
+
+/* Cartes des chambres */
+
+.chambres-container{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px 60px;
+    flex-wrap: wrap;
+}
+
+.chambre-card{
+    background-color: white;
+    width: 320px;
+    border-radius: 10px;
+    border: 2px solid var(--dore);
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 30px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.chambre-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.chambre-card img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.chambre-card h3{
+    color: var(--bleu-nuit);
+    font-size: 23px;
+    margin: 20px 10px;
+}
+
+.chambre-card p{
+    margin: 15px;
+    line-height: 1.6;
+}
+
+.chambre-card .prix{
+    color:var(--dore);
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* =========================
+   8. PAGE SERVICES
+========================= */
+
+.services-intro {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.services-intro h2 {
+    color: var(--bleu-nuit);
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.services-intro p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* Cartes des services */
+
+.services-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px 60px;
+    flex-wrap: wrap;
+}
+
+.service-card {
+    background-color: white;
+    width: 280px;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 25px;
+
+    border: 2px solid var(--dore);
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.service-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.service-card h3 {
+    color: var(--bleu-nuit);
+    font-size: 21px;
+    margin: 20px 10px;
+}
+
+.service-card p {
+    font-size: 15px;
+    line-height: 1.6;
+    margin: 15px;
+}
+
+/* =========================
+   9. PAGE À PROPOS
+========================= */
+
+.apropos-intro{
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.apropos-intro h2{
+    color:var(--bleu-nuit);
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.apropos-intro p{
+    font-size: 18px;
+}
+
+.histoire{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    padding: 50px 80px;
+}
+
+.histoire-image{
+    width: 45%;
+}
+
+.histoire-image img{
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 3px solid var(--dore);
+}
+
+.histoire-texte{
+    width: 45%;
+}
+
+.histoire-texte h2{
+    color: var(--bleu-nuit);
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.histoire-texte p{
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.philosophie{
+    background-color: var(--bleu-nuit);
+    color: white;
+    text-align: center;
+    padding: 60px 100px;
+}
+
+.philosophie h2{
+    color: var(--dore);
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.philosophie p{
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* Engagements */
+
+.engagements {
+    text-align: center;
+    padding: 60px 40px;
+}
+
+.engagements h2 {
+    font-size: 35px;
+    margin-bottom: 35px;
+}
+
+.engagements-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.engagement {
+    background-color: white;
+    border: 2px solid var(--dore);
+    border-radius: 10px;
+    padding: 30px;
+    width: 280px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.engagement h3{
+    color:var(--dore);
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.engagement p{
+    line-height: 1.6;
+}
+
+/* =========================
+   10. PAGE GALERIE
+========================= */
+
+.galerie-intro{
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.galerie-intro h2{
+    color: var(--bleu-nuit);
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.galerie-intro p{
+    font-size: 18px;
+}
+
+.galerie-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    padding: 40px 60px;
+}
+
+.galerie-item{
+    background-color: white;
+    border: 2px solid var(--dore);
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.galerie-item:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.galerie-item img{
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    display: block;
+}
+
+.galerie-item h3{
+    color: var(--bleu-nuit);
+    padding: 20px;
+    font-size: 21px;
+}
+
+/* =========================
+   11. PAGE CONTACT
+========================= */
+
+.contact-intro{
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.contact-intro h2{
+    color:var(--bleu-nuit);
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.contact-intro p{
+    font-size: 18px;
+}
+
+/* Conteneur principal */
+
+.contact-container{
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 40px;
+    padding: 40px 60px 70px;
+}
+
+/* Coordonnées */
+
+.contact-info{
+    background-color: var(--bleu-nuit);
+    color: white;
+    padding: 35px;
+    width: 35%;
+    border-radius: 10px;
+}
+
+.contact-info h2{
+    color:var(--dore);
+    margin-bottom: 30px;
+    font-size: 27px;
+}
+
+.contact-item{
+    margin-bottom: 25px;
+}
+
+.contact-item h3{
+    color: var(--dore);
+    margin-bottom: 8px;
+}
+
+.contact-item p{
+    line-height: 1.6;
+}
+
+/* Formulaire */
+
+.contact-form{
+    background-color: white;
+    padding: 35px;
+    width: 50%;
+    border-radius: 10px;
+    border: 2px solid var(--dore);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.contact-form h2{
+    color: var(--bleu-nuit);
+    margin-bottom: 25px;
+    font-size: 27px;
+}
+
+.contact-form form{
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form label{
+    margin-bottom: 8px;
+    font-weight: bold;
+    color:var(--bleu-nuit);
+}
+
+.contact-form input,
+.contact-form textarea{
+    padding: 13px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus{
+    outline: none;
+    border: 2px solid var(--bleu-electrique);
+}
+
+.contact-form textarea{
+    resize: vertical;
+}
+
+.contact-form button{
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* =========================
+   12. RESPONSIVE TABLETTE
+========================= */
+
+@media screen and (max-width: 1024px){
+    /* Navigation */
+    header{
+        padding: 20px 25px;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    nav ul{
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    /* Chambres et services */
+    .chambres-container,
+    .services-container{
+        padding: 30px 20px;
+        gap: 20px;
+    }
+
+    .chambre-card{
+        width: 280px;
+    }
+
+    .service-card{
+        width: 280px;
+    }
+
+     /* Galerie */
+     .galerie-container{
+        grid-template-columns: repeat(2, 1fr);
+        padding: 30px;
+     }
+
+     /*contact*/
+     .contact-container{
+        padding: 30px;
+        gap: 25px;
+     }
+
+     .contact-info{
+        width: 40%;
+     }
+
+     .contact-form{
+        width: 60%;
+     }
+
+     /*histoire*/
+     .histoire{
+        padding: 40px;
+        gap: 30px;
+     }
+}
+
+/* =========================
+   13. RESPONSIVE TELEPHONE
+========================= */
+
+@media screen and (max-width: 767px){
+/*header*/
+header{
+    flex-direction: column;
+    padding: 20px 15px;
+    gap: 20px;
+}
+
+.logo h1{
+    font-size: 25px;
+}
+
+/*navigation*/
+nav{
+    width: 100%;
+}
+
+nav ul{
+    justify-content: center;
+    column-gap: 18px;
+    row-gap: 15px;
+}
+
+nav a{
+    font-size: 14px;
+}
+
+/*titres*/
+.hero-content h2{
+    font-size: 32px;
+}
+
+.hero-content p{
+    font-size: 16px;
+    padding: 0 15px;
+}
+
+.chambres-intro h2,
+.services-intro h2,
+.apropos-intro h2,
+.galerie-intro h2,
+.contact-intro h2{
+    font-size: 30px;
+}
+
+/*chambres et services*/
+.chambres-container,
+.services-container{
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+.chamnbre-card,
+.service-card{
+    width: 100%;
+    max-width: 400px;
+}
+
+/*galerie*/
+.galerie-container{
+    grid-template-columns: 1fr;
+    padding: 20px;
+    gap: 20px;
+}
+
+/*page à propos*/
+.histoire{
+    flex-direction: column;
+    padding: 25px 20px;
+}
+
+.histoire-image,
+.histoire-texte{
+    width: 100%;
+}
+
+.histoire-image img{
+    height: 250px;
+}
+
+.philosophie{
+    padding: 40px 20px;
+}
+
+.engagement-container{
+    flex-direction: column;
+    align-items: center;
+}
+
+.engagement{
+    width: 100%;
+    max-width: 400px;
+}
+
+/*contact*/
+.contact-container{
+    flex-direction: column;
+    padding: 20px;
+}
+
+.contact-info,
+.contact-form{
+    width: 100%;
+}
+
+/*bannière*/
+.hero{
+    min-height: 450px;
+}
+
+/*footer*/
+footer{
+    font-size: 14px;
+    padding: 20px 10px;
+}
+}
+
+/* =========================
+   14. FINITIONS ET ANIMATIONS
+========================= */
+
+/* Liens de navigation */
+nav a{
+    transition: color 0.3s ease;
+}
+
+nav a:hover{
+    color:var(--dore);
+}
+
+/*bouton*/
+.btn{
+    transition: all 0.3s ease;
+}
+
+.btn:hover{
+    background-color: var(--bleu-electrique);
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/*cartes*/
+.chambre-card,
+.service-card,
+.galerie-item,
+.engagement{
+    transform: color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.chambre-card:hover,
+.service-card:hover,
+.galerie-item:hover,
+.engagement:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/*images*/
+.galerie-item img{
+    transition: transform 0.3s ease;
+}
+
+.galerie-item:hover img {
+    transform: scale(1.04);
+}
+
+/* Accessibilité : navigation au clavier */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid var(--bleu-electrique);
+    outline-offset: 3px;
+}
